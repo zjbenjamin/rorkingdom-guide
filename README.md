@@ -1,8 +1,8 @@
 ![洛手助手](assets/banner.svg)
 
 <p align="center">
-<a href="https://github.com/zjbenjamin/rorkingdom-guide/commits/master"><img alt="Last Commit" width="220" src="assets/buttons/last-commit.svg"></a>
-<a href="https://github.com/zjbenjamin/rorkingdom-guide"><img alt="Repo Size" width="220" src="assets/buttons/repo-size.svg"></a>
+<a href="https://github.com/zjbenjamin/rorkingdom-guide/commits/master"><img alt="Last Commit" src="assets/buttons/last-commit.svg"></a>
+<a href="https://github.com/zjbenjamin/rorkingdom-guide"><img alt="Repo Size" src="assets/buttons/repo-size.svg"></a>
 </p>
 
 # 洛手助手
@@ -23,10 +23,10 @@
 ## 运营者
 
 <p align="center">
-  <a href="mailto:rockdev2003@gmail.com"><img alt="邮箱" width="220" src="assets/buttons/email.svg"></a>
-  <a href="https://weibo.com/u/3649199135"><img alt="微博" width="220" src="assets/buttons/weibo.svg"></a>
-  <a href="https://163cn.tv/bmP5ABNm"><img alt="网易云" width="220" src="assets/buttons/netease.svg"></a>
-  <a href="https://v.douyin.com/sky3pD3m8B4/"><img alt="抖音" width="220" src="assets/buttons/douyin.svg"></a>
-  <a href="https://x.com/TheRock_Dev"><img alt="X" width="220" src="assets/buttons/x.svg"></a>
-  <a href="https://t.me/ttmlxiugai"><img alt="Telegram" width="220" src="assets/buttons/telegram.svg"></a>
+  <a href="mailto:rockdev2003@gmail.com"><img alt="邮箱" src="assets/buttons/email.svg"></a>
+  <a href="https://weibo.com/u/3649199135"><img alt="微博" src="assets/buttons/weibo.svg"></a>
+  <a href="https://163cn.tv/bmP5ABNm"><img alt="网易云" src="assets/buttons/netease.svg"></a>
+  <a href="https://v.douyin.com/sky3pD3m8B4/"><img alt="抖音" src="assets/buttons/douyin.svg"></a>
+  <a href="https://x.com/TheRock_Dev"><img alt="X" src="assets/buttons/x.svg"></a>
+  <a href="https://t.me/ttmlxiugai"><img alt="Telegram" src="assets/buttons/telegram.svg"></a>
 </p>
