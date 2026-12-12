@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="洛手助手">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1b2e"/><stop offset=".55" stop-color="#123524"/><stop offset="1" stop-color="#2b1b4d"/></linearGradient>
+    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#34d399"/><stop offset=".55" stop-color="#38bdf8"/><stop offset="1" stop-color="#e879f9"/></linearGradient>
+    <linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity=".04"/></linearGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="34"/></filter>
+  </defs>
+  <rect width="1200" height="320" rx="24" fill="url(#bg)"/>
+  <circle cx="1040" cy="30" r="150" fill="#34d399" opacity=".26" filter="url(#soft)"/>
+  <circle cx="1120" cy="300" r="140" fill="#38bdf8" opacity=".22" filter="url(#soft)"/>
+  <rect x="1" y="1" width="1198" height="318" rx="23" fill="none" stroke="#fff" stroke-opacity=".18"/>
+  <g font-family="'MiSans','PingFang SC','Microsoft YaHei',sans-serif">
+    <rect x="56" y="48" width="168" height="38" rx="19" fill="url(#gl)" stroke="#fff" stroke-opacity=".22"/>
+    <circle cx="82" cy="67" r="6" fill="#34d399"/><text x="98" y="74" font-size="19" font-weight="600" fill="#d1fae5">微信小程序</text>
+    <text x="54" y="158" font-size="76" font-weight="800" fill="#f8fafc">洛手助手</text>
+    <text x="58" y="208" font-size="27" fill="#cbd5e1">洛克王国攻略助手 · 技能 / 活动 / 捕捉 / 地图</text>
+    <g font-size="20" font-weight="600">
+      <rect x="56" y="238" width="132" height="42" rx="21" fill="url(#gl)" stroke="#6ee7b7" stroke-opacity=".45"/><text x="122" y="266" text-anchor="middle" fill="#a7f3d0">攻略</text>
+      <rect x="202" y="238" width="132" height="42" rx="21" fill="url(#gl)" stroke="#7dd3fc" stroke-opacity=".45"/><text x="268" y="266" text-anchor="middle" fill="#bae6fd">图鉴</text>
+      <rect x="348" y="238" width="132" height="42" rx="21" fill="url(#gl)" stroke="#f0abfc" stroke-opacity=".45"/><text x="414" y="266" text-anchor="middle" fill="#fae8ff">活动</text>
+    </g>
+  </g>
+  <g>
+    <rect x="760" y="58" width="368" height="204" rx="26" fill="url(#gl)" stroke="#fff" stroke-opacity=".24"/>
+    <circle cx="830" cy="122" r="34" fill="url(#ac)"/>
+    <text x="830" y="136" text-anchor="middle" font-family="'MiSans',sans-serif" font-size="34" font-weight="800" fill="#fff">洛</text>
+    <g font-family="'MiSans','PingFang SC','Microsoft YaHei',sans-serif">
+      <text x="888" y="112" font-size="28" font-weight="750" fill="#f8fafc">Roco Helper</text>
+      <text x="888" y="146" font-size="19" fill="#aebbd0">查技能 · 看活动 · 找精灵</text>
+    </g>
+    <rect x="800" y="190" width="288" height="8" rx="4" fill="#fff" opacity=".14"/>
+    <rect x="800" y="190" width="210" height="8" rx="4" fill="url(#ac)"/>
+    <text x="800" y="232" font-family="'MiSans',sans-serif" font-size="17" fill="#94a3b8">ZJBENJAMIN</text>
+  </g>
+</svg>
